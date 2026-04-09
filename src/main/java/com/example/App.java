@@ -5,6 +5,6 @@ public class App {
     }
     public static void main(String[] args) {
         App obj = new App();
-        System.out.println("Result = " + obj.multiply(5, 3));
+        System.out.println("Result = " + obj.multiply(10, 2));
     }
 }
